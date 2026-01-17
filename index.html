@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Placement Analysis Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Placement Analysis Dashboard</h1>
+  <p class="subtitle">Real-time analysis on student placements to identify trends, skill demand, and hiring patterns.</p>
+
+  <!-- Buttons -->
+  <div class="menu">
+    <button onclick="loadReport('year')" id="yearBtn">Placement Percentage</button>
+    <button onclick="loadReport('average')" id="averageBtn">Average Package Trend</button>
+    <button onclick="loadReport('recruit')" id="recruitBtn">Recruiting Companies</button>
+    <button onclick="loadReport('branch')" id="branchBtn">Branch-wise Placements</button>
+    <button onclick="loadReport('cgpa')" id="cgpaBtn">CGPA vs Package</button>
+    <button onclick="loadReport('role')" id="roleBtn">Role-Wise Placements</button>
+    <button onclick="loadReport('skills')" id="skillsBtn">Package LPA by Skills and Branch</button>
+  </div>
+  </div>
+
+  <!-- Embedded Report -->
+  <iframe id="reportFrame"></iframe>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
